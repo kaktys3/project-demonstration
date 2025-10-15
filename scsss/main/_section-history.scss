@@ -1,0 +1,40 @@
+.history-cafe {
+    padding: 186px 0px 423px;
+}
+
+.img-history__title,
+.text-history__title {
+    font-weight: 600;
+    font-size: 60px;
+    text-align: center;
+    color: #ffdbaf;
+}
+
+.text-history__text {
+    font-weight: 400;
+    font-size: 35px;
+    text-align: center;
+    color: #ffdbaf;
+    max-width: 1040px;
+    padding: 54px 0px;
+    border-bottom: 2px solid #ffdaaf;
+    border-top: 2px solid #ffdaaf;
+}
+
+.text-history {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.img-history {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 62px;
+}
+
+.img-history__title {
+    padding: 118px 0px 0px;
+}

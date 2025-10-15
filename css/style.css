@@ -1,0 +1,259 @@
+.header {
+  background-image: url(../img/coffee-evening.png);
+  height: 689px;
+  width: 100vw;
+}
+
+.container {
+  margin: 0 auto;
+  padding: 0px 15px;
+}
+
+.div-general {
+  display: flex;
+  justify-content: center;
+}
+
+.div-general__nav-menu {
+  display: flex;
+  justify-content: center;
+  background: rgba(16, 3, 0, 0.9);
+  border-radius: 0 0 50px 50px;
+  padding: 12px 127px;
+  gap: 44px;
+}
+
+.div-general__nav-link {
+  font-weight: 900;
+  font-size: 25px;
+  color: #ffdcb0;
+  text-decoration: none;
+}
+
+main {
+  background-image: url(../img/MainPanel.png);
+  background-size: 100vw;
+  margin-top: -200px;
+  width: 100vw;
+}
+
+.general-menu {
+  padding: 176px 0px;
+}
+
+.menu-title {
+  font-weight: 600;
+  font-size: 100px;
+  text-align: center;
+  color: #ffddb6;
+  padding: 152px 0px 180px;
+  border-bottom: 1px solid;
+}
+
+.general-menu__title-food {
+  font-weight: 700;
+  font-size: 60px;
+  text-align: center;
+  color: #ffdaad;
+  padding: 47px 0px 9px;
+}
+
+.general-menu__title-drinks {
+  font-weight: 700;
+  font-size: 60px;
+  text-align: center;
+  color: #ffdaad;
+  padding: 129px 0px 31px;
+}
+
+.general-menu__foods-text {
+  font-weight: 600;
+  font-size: 25px;
+  text-align: center;
+  color: #ffdaad;
+}
+
+.general-menu__block-card {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.general-menu__foods {
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+}
+
+.general-menu__options {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 142px;
+  background-image: url(../img/Card-coffee.png);
+  width: 851px;
+  height: 569px;
+  background-repeat: no-repeat;
+}
+
+.general-menu__drinks-text {
+  font-weight: 400;
+  font-size: 35px;
+  line-height: 143%;
+  color: #100e0b;
+  width: 280px;
+}
+
+.general-menu__drinks {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.menu {
+  border-bottom: 2px solid #ffdaaf;
+}
+
+.history-cafe {
+  padding: 186px 0px 423px;
+}
+
+.img-history__title,
+.text-history__title {
+  font-weight: 600;
+  font-size: 60px;
+  text-align: center;
+  color: #ffdbaf;
+}
+
+.text-history__text {
+  font-weight: 400;
+  font-size: 35px;
+  text-align: center;
+  color: #ffdbaf;
+  max-width: 1040px;
+  padding: 54px 0px;
+  border-bottom: 2px solid #ffdaaf;
+  border-top: 2px solid #ffdaaf;
+}
+
+.text-history {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.img-history {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 62px;
+}
+
+.img-history__title {
+  padding: 118px 0px 0px;
+}
+
+.footer {
+  display: flex;
+  align-items: baseline;
+  background: #060100;
+  border-top: 3px solid #fff;
+}
+
+.setings-number__title {
+  font-weight: 600;
+  font-size: 40px;
+  color: white;
+}
+
+.setings-number__text {
+  font-weight: 600;
+  font-size: 30px;
+  color: white;
+}
+
+.setings-number {
+  display: flex;
+  flex-direction: column;
+  border-right: 3px solid #fff;
+  max-width: 489px;
+  padding: 83px 73px 351px 183px;
+  gap: 25px;
+}
+
+.setings-number__box-social {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+}
+
+.company-communication {
+  margin: 0 auto;
+}
+
+.company-communication-box__title {
+  font-weight: 600;
+  font-size: 40px;
+  text-align: center;
+  color: #fff;
+}
+
+.company-communication-box__name-title,
+.company-communication-box__address-title,
+.company-communication-box__message-title {
+  font-weight: 400;
+  font-size: 30px;
+  color: #fff;
+}
+
+.company-communication-box__send-message {
+  background: #060100;
+  border: 5px solid #fff;
+  border-radius: 30px;
+  padding: 14px 55px;
+  margin: 50px 0px 0px;
+  font-weight: 700;
+  font-size: 35px;
+  text-align: center;
+  color: #fff;
+}
+
+.company-communication-box__message {
+  background: #d9d9d9;
+  border: 3px solid #1a1a1a;
+  border-radius: 30px;
+  width: 958px;
+  height: 160px;
+}
+
+.company-communication-box__name,
+.company-communication-box__address {
+  background: #d9d9d9;
+  border: 3px solid #1a1a1a;
+  border-radius: 30px;
+  width: 458px;
+  height: 35px;
+}
+
+.company-communication-box__address-box,
+.company-communication-box__name-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.company-communication-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.company-communication-box__name-input {
+  display: flex;
+  gap: 42px;
+  padding: 29px 0px 53px;
+}

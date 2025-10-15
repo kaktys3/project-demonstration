@@ -1,0 +1,68 @@
+.company-communication {
+    margin: 0 auto;
+}
+
+.company-communication-box__title {
+    font-weight: 600;
+    font-size: 40px;
+    text-align: center;
+    color: #fff;
+}
+
+.company-communication-box__name-title,
+.company-communication-box__address-title,
+.company-communication-box__message-title {
+    font-weight: 400;
+    font-size: 30px;
+    color: #fff;
+}
+
+.company-communication-box__send-message {
+    background: #060100;
+    border: 5px solid #fff;
+    border-radius: 30px;
+    padding: 14px 55px;
+    margin: 50px 0px 0px;
+    font-weight: 700;
+    font-size: 35px;
+    text-align: center;
+    color: #fff;
+}
+
+.company-communication-box__message {
+    background: #d9d9d9;
+    border: 3px solid #1a1a1a;
+    border-radius: 30px;
+    width: 958px;
+    height: 160px;
+}
+
+.company-communication-box__name,
+.company-communication-box__address {
+    background: #d9d9d9;
+    border: 3px solid #1a1a1a;
+    border-radius: 30px;
+    width: 458px;
+    height: 35px;
+}
+
+.company-communication-box__address-box,
+.company-communication-box__name-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.company-communication-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.company-communication-box__name-input {
+    display: flex;
+    gap: 42px;
+    padding: 29px 0px 53px;
+}

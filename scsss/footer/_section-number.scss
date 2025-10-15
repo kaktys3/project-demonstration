@@ -1,0 +1,33 @@
+.footer {
+    display: flex;
+    align-items: baseline;
+    background: #060100;
+    border-top: 3px solid #fff;
+}
+
+.setings-number__title {
+    font-weight: 600;
+    font-size: 40px;
+    color: white;
+}
+
+.setings-number__text {
+    font-weight: 600;
+    font-size: 30px;
+    color: white;
+}
+
+.setings-number {
+    display: flex;
+    flex-direction: column;
+    border-right: 3px solid #fff;
+    max-width: 489px;
+    padding: 83px 73px 351px 183px;
+    gap: 25px;
+}
+
+.setings-number__box-social {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}

@@ -1,0 +1,83 @@
+main {
+    background-image: url(../img/MainPanel.png);
+    background-size: 100vw;
+    margin-top: -200px;
+    width: 100vw;
+}
+
+.general-menu {
+    padding: 176px 0px;
+}
+
+.menu-title {
+    font-weight: 600;
+    font-size: 100px;
+    text-align: center;
+    color: #ffddb6;
+    padding: 152px 0px 180px;
+    border-bottom: 1px solid;
+}
+
+.general-menu__title-food {
+    font-weight: 700;
+    font-size: 60px;
+    text-align: center;
+    color: #ffdaad;
+    padding: 47px 0px 9px;
+}
+
+.general-menu__title-drinks {
+    font-weight: 700;
+    font-size: 60px;
+    text-align: center;
+    color: #ffdaad;
+    padding: 129px 0px 31px;
+}
+
+.general-menu__foods-text {
+    font-weight: 600;
+    font-size: 25px;
+    text-align: center;
+    color: #ffdaad;
+}
+
+.general-menu__block-card {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.general-menu__foods {
+    display: flex;
+    flex-direction: column;
+    gap: 56px;
+}
+
+.general-menu__options {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 142px;
+    background-image: url(../img/Card-coffee.png);
+    width: 851px;
+    height: 569px;
+    background-repeat: no-repeat;
+}
+
+.general-menu__drinks-text {
+    font-weight: 400;
+    font-size: 35px;
+    line-height: 143%;
+    color: #100e0b;
+    width: 280px;
+}
+
+.general-menu__drinks {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.menu {
+    border-bottom: 2px solid #ffdaaf;
+}
